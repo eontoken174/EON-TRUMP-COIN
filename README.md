@@ -1,0 +1,2 @@
+# EON-TRUMP-COIN
+ENTC
